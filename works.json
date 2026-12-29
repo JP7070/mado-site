@@ -1,5 +1,17 @@
 [
   {
+    "id": "85cdc1ec-a19e-4497-a35c-c5c340d7fdf8",
+    "category": "anime",
+    "label": "MV",
+    "title": "崩壊：スターレイル『オンパロス宇宙協奏曲』MV",
+    "scope": "映像監督・映像プロデュース",
+    "year": 2026,
+    "image": "/assets/thumbnails/85cdc1ec-a19e-4497-a35c-c5c340d7fdf8-960.webp",
+    "href": "/hsr-onpharos",
+    "sourceImage": "https://i.ytimg.com/vi/9iwM47qMZ_c/maxresdefault.jpg",
+    "imageSmall": "/assets/thumbnails/85cdc1ec-a19e-4497-a35c-c5c340d7fdf8-480.webp"
+  },
+  {
     "id": "f9294743-e6df-414d-8bb4-1e1613632337",
     "category": "commercial",
     "label": "広告・CM",
