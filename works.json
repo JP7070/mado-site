@@ -12,18 +12,6 @@
     "imageSmall": "/assets/thumbnails/f9294743-e6df-414d-8bb4-1e1613632337-480.webp"
   },
   {
-    "id": "85cdc1ec-a19e-4497-a35c-c5c340d7fdf8",
-    "category": "anime",
-    "label": "MV",
-    "title": "崩壊：スターレイル『オンパロス宇宙協奏曲』MV",
-    "scope": "映像演出",
-    "year": 2026,
-    "image": "/assets/thumbnails/85cdc1ec-a19e-4497-a35c-c5c340d7fdf8-960.webp",
-    "href": "/hsr-onpharos",
-    "sourceImage": "https://i.ytimg.com/vi/9iwM47qMZ_c/maxresdefault.jpg",
-    "imageSmall": "/assets/thumbnails/85cdc1ec-a19e-4497-a35c-c5c340d7fdf8-480.webp"
-  },
-  {
     "id": "b6a3e85d-e09b-49ee-be93-f01c0b4916bd",
     "category": "anime",
     "label": "TVアニメ",
@@ -34,6 +22,18 @@
     "href": "/tensei-ken2",
     "sourceImage": "https://i.ytimg.com/vi/4FCUWOqNwCc/maxresdefault.jpg",
     "imageSmall": "/assets/thumbnails/b6a3e85d-e09b-49ee-be93-f01c0b4916bd-480.webp"
+  },
+  {
+    "id": "85cdc1ec-a19e-4497-a35c-c5c340d7fdf8",
+    "category": "anime",
+    "label": "MV",
+    "title": "崩壊：スターレイル『オンパロス宇宙協奏曲』MV",
+    "scope": "映像演出",
+    "year": 2026,
+    "image": "/assets/thumbnails/85cdc1ec-a19e-4497-a35c-c5c340d7fdf8-960.webp",
+    "href": "/hsr-onpharos",
+    "sourceImage": "https://i.ytimg.com/vi/9iwM47qMZ_c/maxresdefault.jpg",
+    "imageSmall": "/assets/thumbnails/85cdc1ec-a19e-4497-a35c-c5c340d7fdf8-480.webp"
   },
   {
     "id": "797e837b-0179-48ca-980a-abdafb0c64bf",
