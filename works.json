@@ -1,5 +1,16 @@
 [
   {
+    "id": "6c68be49-ad0a-4708-b7f7-ecb300740327",
+    "category": "spatial",
+    "label": "空間演出",
+    "title": "第77回NHK紅白歌合戦",
+    "scope": "コンサート映像制作",
+    "year": 2026,
+    "image": "/assets/thumbnails/6c68be49-ad0a-4708-b7f7-ecb300740327-960.webp",
+    "href": "/kohaku26",
+    "imageSmall": "/assets/thumbnails/6c68be49-ad0a-4708-b7f7-ecb300740327-480.webp"
+  },
+  {
     "id": "f9294743-e6df-414d-8bb4-1e1613632337",
     "category": "commercial",
     "label": "広告・CM",
